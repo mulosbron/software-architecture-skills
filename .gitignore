@@ -4,3 +4,24 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 Thumbs.db
+
+# Local work and generated output
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.log
+*.tmp
+.mypy_cache/
+.ruff_cache/
+.venv/
+node_modules/
+coverage/
+.local-assets/
+
+# Locally saved browser archive
+/skills/agent-harness/references/unhobbling-agent-harnesses/*.html
+/skills/agent-harness/references/unhobbling-agent-harnesses/*_files/

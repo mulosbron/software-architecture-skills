@@ -61,3 +61,13 @@ If unclear which mode applies, look at the workspace; do not ask.
 - For a theoretical question, answer directly. No interview, no scan.
 - Do not spawn parallel subagents for an audit unless the user asks for a full-codebase review.
 - Scope stays with the user: these skills set defaults, the user can override them. Say when they do, and record it in the ADR.
+
+
+## Agent workflows and harness references
+
+- For task briefs, meeting-to-draft workflows, summaries, handoff, or agent maintenance, use the [AI Manager Toolkit](skills/ai-manager-toolkit/SKILL.md). Its six workflows, scripts, and templates live together in the toolkit.
+- For harness design, use [agent-harness](skills/agent-harness/SKILL.md). The saved *Unhobbling agent harnesses* article is linked from that skill's references.
+
+## Local files and publishing
+
+Keep credentials, caches, generated output, and downloaded assets out of commits. Before using a missing asset, follow the source and revision recorded in the skill or package documentation. Store downloads in the documented ignored location.

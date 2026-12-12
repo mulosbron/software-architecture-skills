@@ -116,3 +116,13 @@ Clone into your agent's skills directory (for example `~/.agents/`) or copy `AGE
 ## Adding a skill
 
 Keep the format: a one-line `description` starting with "Use when", a goal, the repo's default, boundaries, done criteria. Under 30 lines. If a section only explains a concept, delete it.
+
+
+## Local projects and references
+
+- [ai-manager-toolkit](skills/ai-manager-toolkit/) — Manager brief, meeting drafts, handoff, and agent maintenance
+- [Unhobbling agent harnesses](skills/agent-harness/references/unhobbling-agent-harnesses/README.md) — Summary and upstream article.
+
+## Local files
+
+Use `.env.example` or a skill's documented configuration as a template. Local credentials, generated output, and downloaded assets belong in ignored paths. Read the relevant skill or upstream reference for setup and download instructions.

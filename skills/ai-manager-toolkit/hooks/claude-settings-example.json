@@ -1,0 +1,19 @@
+{
+  "description": "Claude Code / ajan ortamları için örnek ayarlar ve hook şablonu (Alışkanlık 3, 5 ve 6).",
+  "outputStyle": "concise",
+  "hooks": {
+    "SessionStart": [
+      {
+        "description": "Oturum açıldığında bugünün toplantı notlarını ve kural şişme durumunu özetler.",
+        "command": "bash scripts/meeting_inbox_scan.sh meetings || true"
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "description": "Harici mesaj veya yıkıcı dosya işlemi öncesi onay hatırlatıcısı (örnek kanca).",
+        "command": "echo 'Sınır kontrolü: Kapsam dışı dosyalara dokunma, harici gönderim öncesi onay al.'"
+      }
+    ]
+  }
+}

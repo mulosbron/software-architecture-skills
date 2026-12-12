@@ -52,3 +52,8 @@ Resources: `templates/` (`soul.md`, `memory.md`, `claude_desktop_config.json`), 
 **Bundled resources:** `scripts/` · `templates/` · `tools/`
 
 Original skillset overview: [`SKILLSET-README.md`](SKILLSET-README.md). Read the matching sub-skill before running its tools; tool CLIs are relative to this skill folder.
+
+
+## Reference
+
+- [Unhobbling agent harnesses](references/unhobbling-agent-harnesses/README.md) — Summary and upstream article.
